@@ -70,8 +70,22 @@ const configuracaoPadrao = {
 
 // Escreva o código do Bloco 2 abaixo:
 
+// 2.1
+const trilhaCompleta = [...frontendBasico, ...frontendAvancado, "FetchAPI"];
+console.log(`Trilha completa possui: ${trilhaCompleta}`)
 
+// 2.2
+const configuracaoUsuario = { ...configuracaoPadrao, tema: "claro" };
+console.log(configuracaoPadrao);
+console.log(configuracaoUsuario);
 
+// 2.3 
+function somarTodos(...numeros) {
+  return numeros.reduce(function(acc, n) {
+    return acc + n
+  }, 0);
+}
+console.log(somarTodos(10, 20, 30, 40))
 
 
 /* ==========================================================================
