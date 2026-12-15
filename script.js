@@ -136,4 +136,9 @@ console.log(pontos)
 
 // Escreva o código do Bloco 4 abaixo:
 
+console.log("1. Iniciando busca no servidor...")
+
+setTimeout(()=>{
+  console.log("2. Dados recebidos do servidor com sucesso!"), 2000
+})
 
