@@ -112,9 +112,15 @@ const clienteIncompleto = {
 
 // Escreva o código do Bloco 3 abaixo:
 
+// 3.1 
+console.log(clienteIncompleto?.endereco?.cidade)
 
+// 3.2
+const nomeExibicao = clienteIncompleto.nome ?? "Sem apelido"
+const pontos = clienteIncompleto.pontosFidelidade ?? 100
 
-
+console.log(nomeExibicao)
+console.log(pontos)
 
 /* ==========================================================================
    BLOCO 4: FUNDAMENTOS DO ASSINCRONISMO (EVENT LOOP & setTimeout)
