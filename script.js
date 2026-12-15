@@ -142,3 +142,4 @@ setTimeout(()=>{
   console.log("2. Dados recebidos do servidor com sucesso!"), 2000
 })
 
+console.log("3. Interface continua responsiva enquanto aguarda...")
